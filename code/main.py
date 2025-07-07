@@ -9,6 +9,11 @@ import sys
 import subprocess
 import argparse
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Define all Oxford areas
 ALL_OXFORD_AREAS = [
     'E02005940', 'E02005941', 'E02005942', 'E02005943',
@@ -35,7 +40,7 @@ SCRIPT_OPTIONS = {
         'requires_area': True
     },
     '3': {
-        'name': 'Household Assignment HP Tuning',
+        'name': 'Household Assignment',
         'script': 'assignHouseholds.py',
         'description': 'Hyperparameter tuning for household assignment models',
         'requires_area': True
